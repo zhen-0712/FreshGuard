@@ -1,29 +1,40 @@
 {
   "expo": {
-    "name": "FoodWasteApp",
-    "slug": "FoodWasteApp",
+    "name": "FreshGuard",
+    "slug": "FreshGuard",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#F26419"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "com.freshguard.app"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+        "backgroundColor": "#F26419"
+      },
+      "package": "com.freshguard.app"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "bundler": "metro"
+    },
+    "scheme": "freshguard",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        { "cameraPermission": "Allow FreshGuard to access your camera for barcode scanning." }
+      ],
+      [
+        "expo-location",
+        { "locationWhenInUsePermission": "Allow FreshGuard to find nearby food banks." }
+      ],
+      "expo-notifications"
+    ]
   }
 }
