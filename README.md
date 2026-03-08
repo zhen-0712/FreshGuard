@@ -80,6 +80,7 @@ npx expo start --tunnel
 ---
 
 ## 📁 Project Structure
+
 ```
 FreshGuard/
 ├── app/
@@ -91,6 +92,9 @@ FreshGuard/
 │   │   ├── redeem.js           # Redeem hub
 │   │   ├── analytics.js        # Analytics screen
 │   │   └── profile.js          # Profile screen
+│   ├── profile/
+│   │   ├── family.js           # Family group screen
+│   │   └── notifications.js    # Notifications settings screen
 │   └── redeem/
 │       ├── coupons.js          # Coupons page
 │       ├── foodbank.js         # Food Bank page
@@ -103,6 +107,7 @@ FreshGuard/
 │   ├── mockData.js             # All mock data
 │   └── theme.js                # Colors, shadows, utility functions
 ├── images/                     # Local images (see below)
+├── assets/                     # App icons and splash screen
 ├── app.json                    # Expo config
 └── package.json
 ```
